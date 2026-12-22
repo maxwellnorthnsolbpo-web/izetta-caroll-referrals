@@ -4,11 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#292929">
+  <meta name="description" content="Connect with Izetta Carroll for real estate referrals in Chicago and surrounding communities.">
+  <title>Real Estate Referrals | Izetta Carroll</title>
 
-  <title>Izetta Carroll | Real Estate Referral Network</title>
-  <meta name="description" content="Connect with Izetta Carroll for real estate referrals throughout Chicago and surrounding communities. Beyond the Transaction.">
-
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,13 +20,17 @@
       --charcoal: #292929;
       --ivory: #F7F6F3;
       --white: #FFFFFF;
-      --muted: #77716F;
+      --text: #454047;
+      --muted: #777078;
+      --border: #E8DDE3;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
     }
 
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
     }
 
     html {
@@ -35,9 +38,9 @@
     }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--sans);
+      color: var(--text);
       background: var(--ivory);
-      color: var(--charcoal);
       line-height: 1.65;
     }
 
@@ -46,480 +49,539 @@
       text-decoration: none;
     }
 
+    img {
+      max-width: 100%;
+    }
+
     .container {
-      width: min(1160px, 90%);
-      margin: auto;
+      width: min(1160px, calc(100% - 44px));
+      margin: 0 auto;
     }
 
-    /* HEADER */
-
-    header {
-      background: rgba(255,255,255,.97);
-      border-bottom: 1px solid #eee5e9;
-      position: relative;
-      z-index: 5;
-    }
-
-    .header-inner {
-      min-height: 88px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .brand-mark {
-      width: 48px;
-      height: 48px;
-      border: 1px solid var(--pink-dark);
-      color: var(--pink-dark);
-      display: grid;
-      place-items: center;
-      font-family: 'Playfair Display', serif;
-      font-size: 24px;
-    }
-
-    .brand-name {
-      font-family: 'Playfair Display', serif;
-      font-size: 22px;
-      letter-spacing: 1px;
-      line-height: 1.2;
-    }
-
-    .brand-tagline {
-      font-size: 9px;
-      letter-spacing: 2px;
-      color: var(--muted);
-      text-transform: uppercase;
-      margin-top: 5px;
-    }
-
-    .header-link {
-      border-bottom: 1px solid var(--pink-dark);
-      padding-bottom: 5px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    /* HERO */
-
-    .hero {
-      min-height: 540px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      background:
-        linear-gradient(90deg, rgba(25,24,26,.84), rgba(25,24,26,.45)),
-        url('https://images.unsplash.com/photo-1494522358652-f30e61a60313?auto=format&fit=crop&w=2000&q=85')
-        center 48% / cover no-repeat;
-      color: white;
-    }
-
-    .hero-content {
-      max-width: 760px;
-      padding: 95px 0;
-    }
-
-    .eyebrow,
-    .section-label {
+    .eyebrow {
       color: var(--pink-dark);
       text-transform: uppercase;
       letter-spacing: 3px;
       font-size: 11px;
       font-weight: 700;
-      margin-bottom: 17px;
-    }
-
-    .hero .eyebrow {
-      color: #F1C9DC;
-      letter-spacing: 4px;
-      margin-bottom: 22px;
+      margin-bottom: 15px;
     }
 
     h1, h2, h3 {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--serif);
       font-weight: 500;
+      line-height: 1.15;
     }
 
-    .hero h1 {
-      font-size: clamp(42px, 6vw, 72px);
-      line-height: 1.12;
-      margin-bottom: 22px;
+    /* HEADER */
+
+    header {
+      background: var(--charcoal);
+      color: var(--white);
+      position: relative;
+      z-index: 10;
     }
 
-    .hero p {
-      max-width: 580px;
-      color: rgba(255,255,255,.86);
-      font-size: 16px;
-      margin-bottom: 34px;
+    .header-inner {
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
     }
 
-    .button {
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand-logo {
+      width: 76px;
+      height: 76px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 23px;
+      letter-spacing: 1.4px;
+      line-height: 1.2;
+      color: var(--white);
+    }
+
+    .brand-tagline {
+      color: var(--pink);
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+
+    .header-link {
       display: inline-block;
       background: var(--pink);
-      color: #292929;
-      padding: 15px 26px;
-      border: 1px solid var(--pink);
-      font-size: 11px;
+      color: var(--charcoal);
+      padding: 12px 22px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 1.5px;
+      letter-spacing: 1px;
       text-transform: uppercase;
-      transition: .25s;
+      transition: .25s ease;
     }
 
-    .button:hover {
-      background: white;
-      border-color: white;
+    .header-link:hover {
+      background: var(--white);
       transform: translateY(-2px);
     }
 
-    /* INTRO */
+    /* HERO */
 
-    .intro {
+    .hero {
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(24, 22, 24, .82), rgba(24, 22, 24, .30)),
+        url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2000&q=85")
+        center 48% / cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      padding: 105px 0;
+    }
+
+    .hero .eyebrow {
+      color: var(--pink);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6.5vw, 76px);
+      max-width: 720px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      color: var(--pink);
+      font-style: italic;
+    }
+
+    .hero-description {
+      max-width: 570px;
+      color: rgba(255,255,255,.88);
+      font-size: 16px;
+      line-height: 1.9;
+      margin-bottom: 35px;
+    }
+
+    .primary-button {
+      display: inline-block;
+      background: var(--pink);
+      color: var(--charcoal);
+      padding: 16px 28px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      transition: .25s ease;
+    }
+
+    .primary-button:hover {
+      background: var(--white);
+      transform: translateY(-2px);
+    }
+
+    /* INTRODUCTION */
+
+    .intro-section {
       padding: 105px 0;
       background: var(--ivory);
     }
 
     .intro-grid {
       display: grid;
-      grid-template-columns: .9fr 1.1fr;
-      align-items: center;
+      grid-template-columns: 1fr 1fr;
       gap: 75px;
+      align-items: center;
     }
 
     .intro-image {
       min-height: 490px;
       background:
-        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')
+        url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85")
         center / cover no-repeat;
       position: relative;
     }
 
-    .image-caption {
+    .intro-image::after {
+      content: "";
       position: absolute;
-      bottom: 22px;
-      left: 22px;
-      background: rgba(255,255,255,.94);
-      padding: 13px 18px;
-      font-family: 'Playfair Display', serif;
-      font-size: 16px;
+      width: 75%;
+      height: 75%;
+      border: 1px solid var(--pink);
+      right: -17px;
+      bottom: -17px;
+      z-index: 0;
+      pointer-events: none;
     }
 
-    .intro h2,
-    .areas h2,
-    .referral h2 {
+    .intro-copy {
+      padding: 25px 0;
+    }
+
+    .intro-copy h2 {
       font-size: clamp(34px, 4vw, 49px);
-      line-height: 1.2;
-      margin-bottom: 22px;
+      color: var(--charcoal);
+      margin-bottom: 23px;
     }
 
     .intro-copy p {
-      color: #625E5C;
-      margin-bottom: 18px;
+      color: var(--muted);
       font-size: 15px;
+      margin-bottom: 17px;
+      line-height: 1.95;
     }
 
     .signature {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-style: italic;
       color: var(--pink-dark);
-      font-family: 'Playfair Display', serif;
-      font-size: 27px;
-      margin-top: 26px;
+      margin-top: 25px;
     }
 
-    .signature-caption {
+    /* REFERRAL BENEFITS */
+
+    .benefits {
+      background: var(--pink-light);
+      padding: 75px 0;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 35px;
+      text-align: center;
+    }
+
+    .benefit {
+      padding: 10px 20px;
+    }
+
+    .benefit-number {
+      font-family: var(--serif);
+      font-size: 37px;
+      color: var(--pink-dark);
+      margin-bottom: 8px;
+    }
+
+    .benefit h3 {
+      font-size: 21px;
+      color: var(--charcoal);
+      margin-bottom: 10px;
+    }
+
+    .benefit p {
+      font-size: 13px;
       color: var(--muted);
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      line-height: 1.8;
     }
 
     /* SERVICE AREAS */
 
-    .areas {
-      padding: 100px 0;
-      background: #F0E9EC;
+    .areas-section {
+      padding: 105px 0;
+      background: var(--white);
     }
 
     .section-heading {
       text-align: center;
       max-width: 700px;
-      margin: 0 auto 52px;
+      margin: 0 auto 50px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(34px, 4vw, 48px);
+      color: var(--charcoal);
+      margin-bottom: 17px;
     }
 
     .section-heading p {
-      color: #696361;
+      color: var(--muted);
       font-size: 14px;
+      line-height: 1.9;
     }
 
-    .area-grid {
+    .areas-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
     }
 
     .area-card {
-      min-height: 420px;
+      min-height: 330px;
       position: relative;
-      color: white;
+      overflow: hidden;
       display: flex;
       align-items: flex-end;
-      overflow: hidden;
+      padding: 28px;
+      color: var(--white);
       background-size: cover;
       background-position: center;
+      isolation: isolate;
+      transition: .3s ease;
+    }
+
+    .area-card:hover {
+      transform: translateY(-5px);
     }
 
     .area-card::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        0deg,
-        rgba(22,21,23,.94) 0%,
-        rgba(22,21,23,.62) 52%,
-        rgba(22,21,23,.12) 100%
-      );
+      background: linear-gradient(0deg, rgba(20,18,20,.88), rgba(20,18,20,.08));
+      z-index: -1;
     }
 
-    .area-card:nth-child(1) {
-      background-image: url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85');
-    }
-
-    .area-card:nth-child(2) {
-      background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85');
-    }
-
-    .area-card:nth-child(3) {
-      background-image: url('https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=85');
-    }
-
-    .area-content {
-      position: relative;
-      z-index: 1;
-      padding: 30px;
-      width: 100%;
-    }
-
-    .area-number {
-      color: #F1C9DC;
-      font-size: 11px;
-      letter-spacing: 3px;
-      margin-bottom: 8px;
-    }
-
-    .area-content h3 {
+    .area-card h3 {
       font-size: 28px;
-      margin-bottom: 17px;
+      margin-bottom: 10px;
     }
 
-    .area-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px 14px;
-      list-style: none;
+    .area-card p {
       font-size: 12px;
       color: rgba(255,255,255,.88);
+      line-height: 1.8;
     }
 
-    .area-list li::before {
-      content: "— ";
-      color: var(--pink);
+    .area-chicago {
+      background-image: url("https://images.unsplash.com/photo-1494522358652-f30e61a60313?auto=format&fit=crop&w=1000&q=85");
     }
 
-    /* REFERRAL */
+    .area-north {
+      background-image: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85");
+    }
 
-    .referral {
+    .area-suburbs {
+      background-image: url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85");
+    }
+
+    .area-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 25px;
+    }
+
+    /* FORM SECTION */
+
+    .form-section {
       padding: 105px 0;
-      background:
-        linear-gradient(rgba(248,237,243,.95), rgba(248,237,243,.95)),
-        url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85')
-        center / cover;
+      background: var(--pink-light);
     }
 
-    .referral-layout {
+    .form-layout {
       display: grid;
-      grid-template-columns: .75fr 1.25fr;
+      grid-template-columns: .8fr 1.2fr;
       gap: 65px;
       align-items: start;
     }
 
-    .referral-intro {
-      position: sticky;
-      top: 30px;
+    .form-intro {
+      padding-top: 25px;
     }
 
-    .referral-intro p {
-      color: #625E5C;
+    .form-intro h2 {
+      font-size: clamp(35px, 4vw, 49px);
+      color: var(--charcoal);
+      margin-bottom: 22px;
+    }
+
+    .form-intro p {
+      color: var(--muted);
       font-size: 14px;
-      margin-bottom: 24px;
+      line-height: 1.95;
+      margin-bottom: 22px;
     }
 
-    .referral-note {
-      border-left: 3px solid var(--pink-dark);
-      padding: 12px 0 12px 18px;
-      color: #625E5C;
-      font-family: 'Playfair Display', serif;
-      font-size: 18px;
+    .form-contact {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      margin-top: 30px;
+      font-size: 13px;
+      color: var(--charcoal);
+    }
+
+    .form-contact strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 5px;
     }
 
     .form-card {
-      background: rgba(255,255,255,.97);
+      background: var(--white);
       padding: 42px;
-      box-shadow: 0 15px 55px rgba(41,41,41,.08);
+      box-shadow: 0 18px 55px rgba(67, 43, 57, .08);
     }
 
     .form-card h3 {
-      font-size: 28px;
+      font-size: 29px;
+      color: var(--charcoal);
       margin-bottom: 8px;
     }
 
-    .form-description {
+    .form-card > p {
       font-size: 12px;
       color: var(--muted);
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
-    .form-section-title {
-      font-size: 11px;
+    .form-divider {
+      font-family: var(--serif);
+      font-size: 19px;
       color: var(--pink-dark);
-      letter-spacing: 2px;
-      font-weight: 700;
-      text-transform: uppercase;
-      margin: 28px 0 17px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid #eee4e9;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 9px;
+      margin: 27px 0 20px;
     }
 
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 18px;
+      gap: 17px;
     }
 
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
+    .form-group {
+      margin-bottom: 17px;
     }
 
-    .field.full {
+    .form-group.full {
       grid-column: 1 / -1;
     }
 
-    .field label {
+    .form-group label {
+      display: block;
       font-size: 11px;
+      color: var(--charcoal);
       font-weight: 700;
-      color: #4C4847;
+      margin-bottom: 7px;
+      letter-spacing: .5px;
     }
 
-    .field input,
-    .field select,
-    .field textarea {
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
       width: 100%;
-      padding: 13px 14px;
-      border: 1px solid #E5DDE1;
+      border: 1px solid var(--border);
       background: #FFFEFE;
-      color: var(--charcoal);
-      font: inherit;
+      padding: 13px 14px;
+      font-family: var(--sans);
       font-size: 13px;
+      color: var(--text);
       outline: none;
       border-radius: 0;
+      transition: border .2s ease;
     }
 
-    .field input:focus,
-    .field select:focus,
-    .field textarea:focus {
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
       border-color: var(--pink-dark);
     }
 
-    .field textarea {
-      min-height: 110px;
+    .form-group textarea {
+      min-height: 115px;
       resize: vertical;
     }
 
-    .field-error {
-      color: #B3261E;
-      font-size: 11px;
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #AAA2A8;
     }
 
     .consent {
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      margin: 23px 0;
       font-size: 11px;
-      color: #6C6664;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 8px 0 22px;
     }
 
     .consent input {
       margin-top: 4px;
       accent-color: var(--pink-dark);
+      flex-shrink: 0;
     }
 
     .submit-button {
       width: 100%;
-      border: none;
+      border: 0;
       background: var(--charcoal);
-      color: white;
-      padding: 17px;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 11px;
+      color: var(--white);
+      padding: 17px 20px;
+      font-family: var(--sans);
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 2px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
       cursor: pointer;
-      transition: .25s;
+      transition: .25s ease;
     }
 
     .submit-button:hover {
       background: var(--pink-dark);
+      color: var(--white);
     }
 
-    .submit-button:disabled {
-      opacity: .6;
-      cursor: wait;
-    }
-
-    [data-fs-success],
-    [data-fs-error] {
+    .form-success,
+    .form-error {
       display: none;
-      margin-top: 18px;
-      padding: 15px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
       font-size: 13px;
-      border-left: 3px solid var(--pink-dark);
-      background: var(--pink-light);
-      color: var(--charcoal);
+      line-height: 1.6;
     }
 
-    [data-fs-error] {
-      border-left-color: #B3261E;
-      background: #FCEEEE;
+    .form-success {
+      background: #EAF5EC;
+      color: #245B31;
+    }
+
+    .form-error {
+      background: #FCEBEC;
+      color: #8A2630;
     }
 
     /* FOOTER */
 
     footer {
       background: var(--charcoal);
-      color: white;
-      padding: 38px 0;
+      color: var(--white);
+      padding: 45px 0 25px;
     }
 
     .footer-inner {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      align-items: center;
+      gap: 25px;
+      padding-bottom: 28px;
     }
 
     .footer-brand {
-      font-family: 'Playfair Display', serif;
-      font-size: 22px;
+      font-family: var(--serif);
+      font-size: 23px;
+      letter-spacing: 1px;
     }
 
     .footer-tagline {
@@ -530,46 +592,81 @@
       margin-top: 5px;
     }
 
-    .footer-copy {
-      color: rgba(255,255,255,.6);
-      font-size: 11px;
+    .footer-message {
+      max-width: 360px;
+      color: rgba(255,255,255,.7);
+      font-size: 12px;
+      text-align: right;
+      line-height: 1.8;
     }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,.15);
+      padding-top: 20px;
+      text-align: center;
+      color: rgba(255,255,255,.5);
+      font-size: 10px;
+      letter-spacing: .5px;
+    }
+
+    /* RESPONSIVE */
 
     @media (max-width: 850px) {
       .intro-grid,
-      .referral-layout {
+      .form-layout {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 45px;
       }
 
       .intro-image {
-        min-height: 380px;
+        min-height: 400px;
       }
 
-      .area-grid {
+      .areas-grid {
         grid-template-columns: 1fr 1fr;
       }
 
-      .referral-intro {
-        position: static;
+      .form-intro {
+        padding-top: 0;
       }
     }
 
     @media (max-width: 600px) {
+      .container {
+        width: min(100% - 32px, 1160px);
+      }
+
       .header-inner {
-        min-height: 75px;
+        min-height: 82px;
+      }
+
+      .brand {
+        gap: 9px;
+      }
+
+      .brand-logo {
+        width: 54px;
+        height: 54px;
       }
 
       .brand-name {
-        font-size: 18px;
+        font-size: 17px;
+      }
+
+      .brand-tagline {
+        font-size: 8px;
+        letter-spacing: 1.5px;
       }
 
       .header-link {
+        padding: 10px 12px;
         font-size: 9px;
+        letter-spacing: .6px;
       }
 
       .hero {
-        min-height: 480px;
+        min-height: 560px;
+        background-position: 58% center;
       }
 
       .hero-content {
@@ -577,21 +674,38 @@
       }
 
       .hero h1 {
-        font-size: 43px;
+        font-size: 45px;
       }
 
-      .intro,
-      .areas,
-      .referral {
-        padding: 70px 0;
+      .hero-description {
+        font-size: 14px;
       }
 
-      .area-grid {
+      .intro-section,
+      .areas-section,
+      .form-section {
+        padding: 75px 0;
+      }
+
+      .intro-image {
+        min-height: 330px;
+      }
+
+      .benefits {
+        padding: 55px 0;
+      }
+
+      .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .areas-grid {
         grid-template-columns: 1fr;
       }
 
       .area-card {
-        min-height: 390px;
+        min-height: 290px;
       }
 
       .form-card {
@@ -600,15 +714,20 @@
 
       .form-grid {
         grid-template-columns: 1fr;
+        gap: 0;
       }
 
-      .field.full {
+      .form-group.full {
         grid-column: auto;
       }
 
       .footer-inner {
         flex-direction: column;
-        text-align: center;
+        align-items: flex-start;
+      }
+
+      .footer-message {
+        text-align: left;
       }
     }
   </style>
@@ -616,33 +735,22 @@
 
 <body>
 
-<!-- HEADER -->
-<header>
-  <div class="container header-inner">
-
-    <a href="#" class="brand">
-      <img
-        src="https://clients.nsolbpo.com/izetta-carol/assets/images/logo-izetta-carroll-light.png"
-        alt="Izetta Carroll Logo"
-        class="brand-logo"
-      >
-
-      <div>
-        <div class="brand-name">IZETTA CARROLL</div>
-        <div class="brand-tagline">Beyond the Transaction</div>
-      </div>
-    </a>
-
-    <a href="#referral-form" class="header-link">
-      Submit a Referral
-    </a>
-
-  </div>
-</header>
-
-      <a href="#referral-form" class="header-link">
-        Submit a Referral
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Izetta Carroll home">
+        <img
+          src="https://clients.nsolbpo.com/izetta-carol/assets/images/logo-izetta-carroll-light.png"
+          alt="Izetta Carroll Logo"
+          class="brand-logo"
+        >
+        <div>
+          <div class="brand-name">IZETTA CARROLL</div>
+          <div class="brand-tagline">Beyond the Transaction</div>
+        </div>
       </a>
+
+      <a href="#referral-form" class="header-link">Submit a Referral</a>
     </div>
   </header>
 
@@ -651,347 +759,326 @@
   <section class="hero">
     <div class="container">
       <div class="hero-content">
-
-        <div class="eyebrow">
-          A Trusted Real Estate Connection
-        </div>
+        <div class="eyebrow">Real Estate Referral Network</div>
 
         <h1>
-          Let's Build a Stronger Referral Network.
+          Let's Build a Stronger
+          <span>Referral Network.</span>
         </h1>
 
-        <p>
-          Great relationships create great opportunities.
-          Whether you're connecting a buyer, seller, or investor,
-          let's make the next real estate transaction a successful one.
+        <p class="hero-description">
+          Great relationships create great opportunities. Connect your clients
+          with a trusted real estate professional serving Chicago and its
+          surrounding communities.
         </p>
 
-        <a href="#referral-form" class="button">
+        <a href="#referral-form" class="primary-button">
           Send a Referral
         </a>
-
       </div>
     </div>
   </section>
 
 
   <!-- INTRODUCTION -->
-  <section class="intro">
+  <section class="intro-section">
     <div class="container intro-grid">
 
-      <div class="intro-image">
-        <div class="image-caption">
-          Beyond the Transaction
-        </div>
-      </div>
+      <div class="intro-image" role="img" aria-label="Elegant modern residential interior"></div>
 
       <div class="intro-copy">
+        <div class="eyebrow">A Connection You Can Trust</div>
 
-        <div class="section-label">
-          A Personal Introduction
-        </div>
-
-        <h2>
-          Your Trusted Connection in Chicago Real Estate.
-        </h2>
+        <h2>Your Trusted Connection in Chicago Real Estate.</h2>
 
         <p>
-          I'm Izetta Carroll, a real estate professional committed
-          to building meaningful relationships and delivering a
-          thoughtful experience beyond the transaction.
+          Real estate is about more than buying and selling property. It is
+          about people, relationships, and helping clients move confidently
+          into their next chapter.
         </p>
 
         <p>
-          I welcome the opportunity to collaborate with fellow
-          real estate professionals and assist clients looking
-          to buy, sell, or invest throughout Chicago and its
-          surrounding communities.
+          I welcome the opportunity to work with fellow real estate
+          professionals and support clients who need guidance in Chicago
+          and nearby communities.
         </p>
 
         <p>
-          My approach is built around communication, professionalism,
-          local market knowledge, and keeping every referral relationship
-          personal and collaborative.
+          When you make a referral, your relationship with your client matters.
+          My goal is to provide thoughtful communication, attentive service,
+          and a professional experience throughout the process.
         </p>
 
         <div class="signature">Izetta Carroll</div>
-
-        <div class="signature-caption">
-          Luxury Collection Specialist | Licensed Real Estate Agent
-        </div>
-
       </div>
+
+    </div>
+  </section>
+
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="container benefits-grid">
+
+      <div class="benefit">
+        <div class="benefit-number">01</div>
+        <h3>Personal Attention</h3>
+        <p>
+          Every referral represents a relationship. Clients deserve
+          attentive communication and thoughtful support.
+        </p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-number">02</div>
+        <h3>Local Connections</h3>
+        <p>
+          Support for clients exploring Chicago neighborhoods and
+          surrounding suburban communities.
+        </p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-number">03</div>
+        <h3>Professional Partnership</h3>
+        <p>
+          A relationship built around collaboration, communication,
+          and keeping the referring professional informed.
+        </p>
+      </div>
+
     </div>
   </section>
 
 
   <!-- SERVICE AREAS -->
-  <section class="areas">
+  <section class="areas-section">
     <div class="container">
 
       <div class="section-heading">
-        <div class="section-label">Where I Serve</div>
-
-        <h2>Local Knowledge. Meaningful Connections.</h2>
-
+        <div class="eyebrow">Where I Can Help</div>
+        <h2>Chicago & Surrounding Communities</h2>
         <p>
-          Connecting clients with real estate opportunities
-          across Chicago and nearby suburban communities.
+          From the heart of Chicago to its surrounding suburbs, connect
+          your clients with local real estate guidance.
         </p>
       </div>
 
-      <div class="area-grid">
+      <div class="areas-grid">
 
-        <div class="area-card">
-          <div class="area-content">
-            <div class="area-number">01 / CHICAGO</div>
-            <h3>Chicago Neighborhoods</h3>
-
-            <ul class="area-list">
-              <li>Edison Park</li>
-              <li>Fulton Market</li>
-              <li>Gold Coast</li>
-              <li>The Loop</li>
-              <li>Printers Row</li>
-              <li>Old Town</li>
-              <li>River North</li>
-              <li>Streeterville</li>
-              <li>South Loop</li>
-              <li>West Loop</li>
-              <li>Wrigleyville</li>
-              <li>Wicker Park</li>
-            </ul>
+        <div class="area-card area-chicago">
+          <div>
+            <h3>Chicago</h3>
+            <p>
+              Gold Coast · The Loop · River North · Streeterville ·
+              West Loop · South Loop · Old Town · Wicker Park ·
+              Wrigleyville · Printers Row · Fulton Market ·
+              East and other Chicago neighborhoods
+            </p>
           </div>
         </div>
 
-        <div class="area-card">
-          <div class="area-content">
-            <div class="area-number">02 / SUBURBS</div>
-            <h3>Suburban Communities</h3>
-
-            <ul class="area-list">
-              <li>Arlington Heights</li>
-              <li>Barrington Hills</li>
-              <li>La Grange Park</li>
-              <li>La Grange</li>
-              <li>Morton Grove</li>
-              <li>Mount Prospect</li>
-              <li>Northbrook</li>
-              <li>River Forest</li>
-              <li>Palatine</li>
-              <li>Western Springs</li>
-            </ul>
+        <div class="area-card area-north">
+          <div>
+            <h3>North & Northwest Suburbs</h3>
+            <p>
+              Arlington Heights · Barrington Hills · Morton Grove ·
+              Mount Prospect · Northbrook · Palatine
+            </p>
           </div>
         </div>
 
-        <div class="area-card">
-          <div class="area-content">
-            <div class="area-number">03 / COUNTIES</div>
-            <h3>Additional Coverage</h3>
-
-            <ul class="area-list">
-              <li>DuPage County</li>
-              <li>Lake County</li>
-            </ul>
+        <div class="area-card area-suburbs">
+          <div>
+            <h3>Western Suburbs</h3>
+            <p>
+              La Grange · La Grange Park · River Forest ·
+              Western Springs · DuPage County · Lake County
+            </p>
           </div>
         </div>
 
       </div>
+
+      <p class="area-note">
+        Have a client interested in an area not listed? Submit the referral
+        and share the location so we can discuss how to help.
+      </p>
+
     </div>
   </section>
 
 
   <!-- REFERRAL FORM -->
-  <section class="referral" id="referral-form">
+  <section class="form-section" id="referral-form">
+    <div class="container form-layout">
 
-    <div class="container referral-layout">
-
-      <div class="referral-intro">
-
-        <div class="section-label">Let's Collaborate</div>
+      <div class="form-intro">
+        <div class="eyebrow">Let's Work Together</div>
 
         <h2>Have a Referral? Let's Connect.</h2>
 
         <p>
-          Thank you for considering me as your real estate
-          referral partner. Share a few details below, and
-          I'll follow up to discuss the opportunity.
+          Share a few details about your client and their real estate needs.
+          Once submitted, the referral information will be sent through the
+          secure form submission service.
         </p>
 
-        <div class="referral-note">
-          Every great transaction begins with a great relationship.
-        </div>
+        <p>
+          Please include the best way to reach your client, their preferred
+          location, and any details that will help start the conversation.
+        </p>
 
+        <div class="form-contact">
+          <strong>Izetta Carroll</strong>
+          <span>Real Estate Referral Partner</span>
+          <br>
+          <span>Chicago & Surrounding Communities</span>
+        </div>
       </div>
 
 
       <div class="form-card">
+        <h3>Referral Information</h3>
+        <p>Complete the form below to introduce your client.</p>
 
-        <h3>Referral Submission</h3>
+        <!-- Form submission messages -->
+        <div class="form-success" data-fs-success>
+          Thank you! Your referral has been submitted successfully.
+        </div>
 
-        <p class="form-description">
-          Please complete the information below.
-          Fields marked with * are required.
-        </p>
+        <div class="form-error" data-fs-error>
+          Something went wrong while submitting your referral. Please try
+          again or contact Izetta directly.
+        </div>
 
-        <!-- FORMSPREE AJAX FORM -->
-        <form id="referralForm">
+        <!-- Formspree -->
+        <form
+          id="referralForm"
+          action="https://formspree.io/f/mjyrpglv"
+          method="POST"
+        >
 
-          <div class="form-section-title">
-            Your Information
-          </div>
+          <input type="hidden" name="_subject" value="New Real Estate Referral - Izetta Carroll">
+          <input type="hidden" name="form_type" value="Real Estate Referral">
+
+          <div class="form-divider">Your Information</div>
 
           <div class="form-grid">
 
-            <div class="field">
+            <div class="form-group">
               <label for="agentName">Your Full Name *</label>
               <input
                 type="text"
                 id="agentName"
-                name="Agent Name"
-                placeholder="Full name"
+                name="referring_agent_name"
+                placeholder="Your name"
                 required
-                data-fs-field
               >
-              <span class="field-error" data-fs-error="Agent Name"></span>
             </div>
 
-            <div class="field">
-              <label for="brokerage">Brokerage *</label>
+            <div class="form-group">
+              <label for="brokerage">Your Brokerage *</label>
               <input
                 type="text"
                 id="brokerage"
-                name="Brokerage"
-                placeholder="Your brokerage"
+                name="referring_brokerage"
+                placeholder="Brokerage name"
                 required
-                data-fs-field
               >
-              <span class="field-error" data-fs-error="Brokerage"></span>
             </div>
 
-            <div class="field">
-              <label for="agentEmail">Email Address *</label>
+            <div class="form-group">
+              <label for="agentEmail">Your Email *</label>
               <input
                 type="email"
                 id="agentEmail"
-                name="Agent Email"
+                name="referring_agent_email"
                 placeholder="you@example.com"
                 required
-                data-fs-field
               >
-              <span class="field-error" data-fs-error="Agent Email"></span>
             </div>
 
-            <div class="field">
-              <label for="agentPhone">Phone Number *</label>
+            <div class="form-group">
+              <label for="agentPhone">Your Phone</label>
               <input
                 type="tel"
                 id="agentPhone"
-                name="Agent Phone"
+                name="referring_agent_phone"
                 placeholder="Your phone number"
-                required
-                data-fs-field
               >
-              <span class="field-error" data-fs-error="Agent Phone"></span>
             </div>
 
           </div>
 
 
-          <div class="form-section-title">
-            Client Information
-          </div>
+          <div class="form-divider">Your Client's Information</div>
 
           <div class="form-grid">
 
-            <div class="field">
-              <label for="clientName">Client Full Name *</label>
+            <div class="form-group">
+              <label for="clientName">Client's Full Name *</label>
               <input
                 type="text"
                 id="clientName"
-                name="Client Name"
-                placeholder="Client's full name"
+                name="client_name"
+                placeholder="Client's name"
                 required
-                data-fs-field
               >
-              <span class="field-error" data-fs-error="Client Name"></span>
             </div>
 
-            <div class="field">
-              <label for="clientEmail">Client Email</label>
+            <div class="form-group">
+              <label for="clientEmail">Client's Email</label>
               <input
                 type="email"
                 id="clientEmail"
-                name="Client Email"
-                placeholder="Client's email"
-                data-fs-field
+                name="client_email"
+                placeholder="client@example.com"
               >
-              <span class="field-error" data-fs-error="Client Email"></span>
             </div>
 
-            <div class="field">
-              <label for="clientPhone">Client Phone</label>
+            <div class="form-group">
+              <label for="clientPhone">Client's Phone *</label>
               <input
                 type="tel"
                 id="clientPhone"
-                name="Client Phone"
+                name="client_phone"
                 placeholder="Client's phone number"
-                data-fs-field
+                required
               >
             </div>
 
-            <div class="field">
+            <div class="form-group">
               <label for="referralType">Referral Type *</label>
-              <select
-                id="referralType"
-                name="Referral Type"
-                required
-                data-fs-field
-              >
+              <select id="referralType" name="referral_type" required>
                 <option value="">Select referral type</option>
                 <option value="Buyer">Buyer</option>
                 <option value="Seller">Seller</option>
-                <option value="Buyer and Seller">Buyer and Seller</option>
+                <option value="Buyer and Seller">Buyer & Seller</option>
+                <option value="Renter">Renter</option>
                 <option value="Investor">Investor</option>
-                <option value="Commercial">Commercial</option>
                 <option value="Other">Other</option>
               </select>
-              <span class="field-error" data-fs-error="Referral Type"></span>
             </div>
 
-          </div>
-
-
-          <div class="form-section-title">
-            Property & Referral Details
-          </div>
-
-          <div class="form-grid">
-
-            <div class="field">
-              <label for="location">Desired Location *</label>
+            <div class="form-group">
+              <label for="location">Preferred Location *</label>
               <input
                 type="text"
                 id="location"
-                name="Desired Location"
-                placeholder="City, neighborhood or area"
+                name="preferred_location"
+                placeholder="City or neighborhood"
                 required
-                data-fs-field
               >
-              <span class="field-error" data-fs-error="Desired Location"></span>
             </div>
 
-            <div class="field">
+            <div class="form-group">
               <label for="propertyType">Property Type</label>
-              <select
-                id="propertyType"
-                name="Property Type"
-                data-fs-field
-              >
+              <select id="propertyType" name="property_type">
                 <option value="">Select property type</option>
-                <option value="Condo">Condo</option>
-                <option value="Townhome">Townhome</option>
-                <option value="Single Family">Single Family</option>
+                <option value="Single Family Home">Single Family Home</option>
+                <option value="Condominium">Condominium</option>
+                <option value="Townhouse">Townhouse</option>
                 <option value="Multi-Family">Multi-Family</option>
                 <option value="Commercial">Commercial</option>
                 <option value="Land">Land</option>
@@ -999,41 +1086,35 @@
               </select>
             </div>
 
-            <div class="field">
-              <label for="budget">Estimated Budget</label>
+            <div class="form-group">
+              <label for="budget">Estimated Budget / Price</label>
               <input
                 type="text"
                 id="budget"
-                name="Estimated Budget"
-                placeholder="Example: $400,000 - $500,000"
-                data-fs-field
+                name="estimated_budget"
+                placeholder="Example: $400,000"
               >
             </div>
 
-            <div class="field">
+            <div class="form-group">
               <label for="timeline">Expected Timeline</label>
-              <select
-                id="timeline"
-                name="Expected Timeline"
-                data-fs-field
-              >
+              <select id="timeline" name="expected_timeline">
                 <option value="">Select timeline</option>
                 <option value="Immediately">Immediately</option>
                 <option value="Within 30 Days">Within 30 Days</option>
-                <option value="1-3 Months">1–3 Months</option>
-                <option value="3-6 Months">3–6 Months</option>
-                <option value="6+ Months">6+ Months</option>
-                <option value="Not Sure">Not Sure</option>
+                <option value="1–3 Months">1–3 Months</option>
+                <option value="3–6 Months">3–6 Months</option>
+                <option value="More than 6 Months">More than 6 Months</option>
+                <option value="Not Sure">Not Sure Yet</option>
               </select>
             </div>
 
-            <div class="field full">
-              <label for="details">Additional Information</label>
+            <div class="form-group full">
+              <label for="details">Additional Details</label>
               <textarea
                 id="details"
-                name="Additional Information"
-                placeholder="Tell me more about the client, their needs, preferences, or other helpful details..."
-                data-fs-field
+                name="additional_details"
+                placeholder="Tell us more about your client's needs, preferences, or circumstances..."
               ></textarea>
             </div>
 
@@ -1043,68 +1124,57 @@
           <label class="consent">
             <input
               type="checkbox"
-              name="Referral Contact Consent"
-              value="Confirmed"
+              name="referral_consent"
+              value="I confirm I have permission to share these contact details."
               required
             >
             <span>
-              I confirm that I have permission to share the
-              contact information provided above for the purpose
-              of this real estate referral.
+              I confirm that I have permission to share my client's contact
+              information for the purpose of this real estate referral. *
             </span>
           </label>
-
-
-          <!-- SUCCESS MESSAGE -->
-          <div data-fs-success role="status" aria-live="polite">
-            Thank you! Your referral has been submitted successfully.
-            Izetta looks forward to connecting with you.
-          </div>
-
-          <!-- ERROR MESSAGE -->
-          <div data-fs-error role="alert" aria-live="assertive">
-            Something went wrong. Please review your information and try again.
-          </div>
-
 
           <button
             type="submit"
             class="submit-button"
             data-fs-submit-btn
           >
-            SEND REFERRAL
+            Submit Referral
           </button>
 
         </form>
-
       </div>
+
     </div>
   </section>
 
 
   <!-- FOOTER -->
   <footer>
-    <div class="container footer-inner">
+    <div class="container">
 
-      <div>
-        <div class="footer-brand">Izetta Carroll</div>
-        <div class="footer-tagline">Beyond the Transaction</div>
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">IZETTA CARROLL</div>
+          <div class="footer-tagline">Beyond the Transaction</div>
+        </div>
+
+        <p class="footer-message">
+          Building meaningful connections through real estate,
+          professional collaboration, and trusted referrals.
+        </p>
       </div>
 
-      <div class="footer-copy">
-        © <span id="currentYear"></span> Izetta Carroll.
-        All Rights Reserved.
+      <div class="copyright">
+        © <span id="currentYear"></span> Izetta Carroll. All Rights Reserved.
       </div>
 
     </div>
   </footer>
 
 
-  <!-- FORMSPREE AJAX INITIALIZATION -->
+  <!-- FORMspree AJAX INTEGRATION -->
   <script>
-    document.getElementById('currentYear').textContent =
-      new Date().getFullYear();
-
     window.formspree = window.formspree || function () {
       (formspree.q = formspree.q || []).push(arguments);
     };
@@ -1115,9 +1185,11 @@
     });
   </script>
 
-  <script
-    src="https://unpkg.com/@formspree/ajax@1"
-    defer>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+  <script>
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
   </script>
 
 </body>
